@@ -1,0 +1,213 @@
+is_global = true
+build_property.TargetFramework = net8.0
+build_property.TargetPlatformMinVersion = 
+build_property.UsingMicrosoftNETSdkWeb = true
+build_property.ProjectTypeGuids = 
+build_property.InvariantGlobalization = 
+build_property.PlatformNeutralAssembly = 
+build_property.EnforceExtendedAnalyzerRules = 
+build_property._SupportedPlatformList = Linux,macOS,Windows
+build_property.RootNamespace = doan
+build_property.RootNamespace = doan
+build_property.ProjectDir = C:\DOAN\thuctapdoanvachuyende\doan\
+build_property.EnableComHosting = 
+build_property.EnableGeneratedComInterfaceComImportInterop = 
+build_property.RazorLangVersion = 8.0
+build_property.SupportLocalizedComponentNames = 
+build_property.GenerateRazorMetadataSourceChecksumAttributes = 
+build_property.MSBuildProjectDirectory = C:\DOAN\thuctapdoanvachuyende\doan
+build_property._RazorSourceGeneratorDebug = 
+build_property.EffectiveAnalysisLevelStyle = 8.0
+build_property.EnableCodeStyleSeverity = 
+
+[C:/DOAN/thuctapdoanvachuyende/doan/Admin/View/ChiTietDonHangs/Create.cshtml]
+build_metadata.AdditionalFiles.TargetPath = QWRtaW5cVmlld1xDaGlUaWV0RG9uSGFuZ3NcQ3JlYXRlLmNzaHRtbA==
+build_metadata.AdditionalFiles.CssScope = 
+
+[C:/DOAN/thuctapdoanvachuyende/doan/Admin/View/ChiTietDonHangs/Delete.cshtml]
+build_metadata.AdditionalFiles.TargetPath = QWRtaW5cVmlld1xDaGlUaWV0RG9uSGFuZ3NcRGVsZXRlLmNzaHRtbA==
+build_metadata.AdditionalFiles.CssScope = 
+
+[C:/DOAN/thuctapdoanvachuyende/doan/Admin/View/ChiTietDonHangs/Details.cshtml]
+build_metadata.AdditionalFiles.TargetPath = QWRtaW5cVmlld1xDaGlUaWV0RG9uSGFuZ3NcRGV0YWlscy5jc2h0bWw=
+build_metadata.AdditionalFiles.CssScope = 
+
+[C:/DOAN/thuctapdoanvachuyende/doan/Admin/View/ChiTietDonHangs/Edit.cshtml]
+build_metadata.AdditionalFiles.TargetPath = QWRtaW5cVmlld1xDaGlUaWV0RG9uSGFuZ3NcRWRpdC5jc2h0bWw=
+build_metadata.AdditionalFiles.CssScope = 
+
+[C:/DOAN/thuctapdoanvachuyende/doan/Admin/View/ChiTietDonHangs/Index.cshtml]
+build_metadata.AdditionalFiles.TargetPath = QWRtaW5cVmlld1xDaGlUaWV0RG9uSGFuZ3NcSW5kZXguY3NodG1s
+build_metadata.AdditionalFiles.CssScope = 
+
+[C:/DOAN/thuctapdoanvachuyende/doan/Admin/View/DanhMucs1/Create.cshtml]
+build_metadata.AdditionalFiles.TargetPath = QWRtaW5cVmlld1xEYW5oTXVjczFcQ3JlYXRlLmNzaHRtbA==
+build_metadata.AdditionalFiles.CssScope = 
+
+[C:/DOAN/thuctapdoanvachuyende/doan/Admin/View/DanhMucs1/Delete.cshtml]
+build_metadata.AdditionalFiles.TargetPath = QWRtaW5cVmlld1xEYW5oTXVjczFcRGVsZXRlLmNzaHRtbA==
+build_metadata.AdditionalFiles.CssScope = 
+
+[C:/DOAN/thuctapdoanvachuyende/doan/Admin/View/DanhMucs1/Details.cshtml]
+build_metadata.AdditionalFiles.TargetPath = QWRtaW5cVmlld1xEYW5oTXVjczFcRGV0YWlscy5jc2h0bWw=
+build_metadata.AdditionalFiles.CssScope = 
+
+[C:/DOAN/thuctapdoanvachuyende/doan/Admin/View/DanhMucs1/Edit.cshtml]
+build_metadata.AdditionalFiles.TargetPath = QWRtaW5cVmlld1xEYW5oTXVjczFcRWRpdC5jc2h0bWw=
+build_metadata.AdditionalFiles.CssScope = 
+
+[C:/DOAN/thuctapdoanvachuyende/doan/Admin/View/DanhMucs1/Index.cshtml]
+build_metadata.AdditionalFiles.TargetPath = QWRtaW5cVmlld1xEYW5oTXVjczFcSW5kZXguY3NodG1s
+build_metadata.AdditionalFiles.CssScope = 
+
+[C:/DOAN/thuctapdoanvachuyende/doan/Admin/View/DanhMucs/Create.cshtml]
+build_metadata.AdditionalFiles.TargetPath = QWRtaW5cVmlld1xEYW5oTXVjc1xDcmVhdGUuY3NodG1s
+build_metadata.AdditionalFiles.CssScope = 
+
+[C:/DOAN/thuctapdoanvachuyende/doan/Admin/View/DanhMucs/Delete.cshtml]
+build_metadata.AdditionalFiles.TargetPath = QWRtaW5cVmlld1xEYW5oTXVjc1xEZWxldGUuY3NodG1s
+build_metadata.AdditionalFiles.CssScope = 
+
+[C:/DOAN/thuctapdoanvachuyende/doan/Admin/View/DanhMucs/Details.cshtml]
+build_metadata.AdditionalFiles.TargetPath = QWRtaW5cVmlld1xEYW5oTXVjc1xEZXRhaWxzLmNzaHRtbA==
+build_metadata.AdditionalFiles.CssScope = 
+
+[C:/DOAN/thuctapdoanvachuyende/doan/Admin/View/DanhMucs/Edit.cshtml]
+build_metadata.AdditionalFiles.TargetPath = QWRtaW5cVmlld1xEYW5oTXVjc1xFZGl0LmNzaHRtbA==
+build_metadata.AdditionalFiles.CssScope = 
+
+[C:/DOAN/thuctapdoanvachuyende/doan/Admin/View/DanhMucs/Index.cshtml]
+build_metadata.AdditionalFiles.TargetPath = QWRtaW5cVmlld1xEYW5oTXVjc1xJbmRleC5jc2h0bWw=
+build_metadata.AdditionalFiles.CssScope = 
+
+[C:/DOAN/thuctapdoanvachuyende/doan/Admin/View/DonHangs/Create.cshtml]
+build_metadata.AdditionalFiles.TargetPath = QWRtaW5cVmlld1xEb25IYW5nc1xDcmVhdGUuY3NodG1s
+build_metadata.AdditionalFiles.CssScope = 
+
+[C:/DOAN/thuctapdoanvachuyende/doan/Admin/View/DonHangs/Delete.cshtml]
+build_metadata.AdditionalFiles.TargetPath = QWRtaW5cVmlld1xEb25IYW5nc1xEZWxldGUuY3NodG1s
+build_metadata.AdditionalFiles.CssScope = 
+
+[C:/DOAN/thuctapdoanvachuyende/doan/Admin/View/DonHangs/Details.cshtml]
+build_metadata.AdditionalFiles.TargetPath = QWRtaW5cVmlld1xEb25IYW5nc1xEZXRhaWxzLmNzaHRtbA==
+build_metadata.AdditionalFiles.CssScope = 
+
+[C:/DOAN/thuctapdoanvachuyende/doan/Admin/View/DonHangs/Edit.cshtml]
+build_metadata.AdditionalFiles.TargetPath = QWRtaW5cVmlld1xEb25IYW5nc1xFZGl0LmNzaHRtbA==
+build_metadata.AdditionalFiles.CssScope = 
+
+[C:/DOAN/thuctapdoanvachuyende/doan/Admin/View/DonHangs/Index.cshtml]
+build_metadata.AdditionalFiles.TargetPath = QWRtaW5cVmlld1xEb25IYW5nc1xJbmRleC5jc2h0bWw=
+build_metadata.AdditionalFiles.CssScope = 
+
+[C:/DOAN/thuctapdoanvachuyende/doan/Admin/View/Home/Index.cshtml]
+build_metadata.AdditionalFiles.TargetPath = QWRtaW5cVmlld1xIb21lXEluZGV4LmNzaHRtbA==
+build_metadata.AdditionalFiles.CssScope = 
+
+[C:/DOAN/thuctapdoanvachuyende/doan/Admin/View/Home/Privacy.cshtml]
+build_metadata.AdditionalFiles.TargetPath = QWRtaW5cVmlld1xIb21lXFByaXZhY3kuY3NodG1s
+build_metadata.AdditionalFiles.CssScope = 
+
+[C:/DOAN/thuctapdoanvachuyende/doan/Admin/View/KhuyenMais/Create.cshtml]
+build_metadata.AdditionalFiles.TargetPath = QWRtaW5cVmlld1xLaHV5ZW5NYWlzXENyZWF0ZS5jc2h0bWw=
+build_metadata.AdditionalFiles.CssScope = 
+
+[C:/DOAN/thuctapdoanvachuyende/doan/Admin/View/KhuyenMais/Delete.cshtml]
+build_metadata.AdditionalFiles.TargetPath = QWRtaW5cVmlld1xLaHV5ZW5NYWlzXERlbGV0ZS5jc2h0bWw=
+build_metadata.AdditionalFiles.CssScope = 
+
+[C:/DOAN/thuctapdoanvachuyende/doan/Admin/View/KhuyenMais/Details.cshtml]
+build_metadata.AdditionalFiles.TargetPath = QWRtaW5cVmlld1xLaHV5ZW5NYWlzXERldGFpbHMuY3NodG1s
+build_metadata.AdditionalFiles.CssScope = 
+
+[C:/DOAN/thuctapdoanvachuyende/doan/Admin/View/KhuyenMais/Edit.cshtml]
+build_metadata.AdditionalFiles.TargetPath = QWRtaW5cVmlld1xLaHV5ZW5NYWlzXEVkaXQuY3NodG1s
+build_metadata.AdditionalFiles.CssScope = 
+
+[C:/DOAN/thuctapdoanvachuyende/doan/Admin/View/KhuyenMais/Index.cshtml]
+build_metadata.AdditionalFiles.TargetPath = QWRtaW5cVmlld1xLaHV5ZW5NYWlzXEluZGV4LmNzaHRtbA==
+build_metadata.AdditionalFiles.CssScope = 
+
+[C:/DOAN/thuctapdoanvachuyende/doan/Admin/View/NguoiDungs/Create.cshtml]
+build_metadata.AdditionalFiles.TargetPath = QWRtaW5cVmlld1xOZ3VvaUR1bmdzXENyZWF0ZS5jc2h0bWw=
+build_metadata.AdditionalFiles.CssScope = 
+
+[C:/DOAN/thuctapdoanvachuyende/doan/Admin/View/NguoiDungs/Delete.cshtml]
+build_metadata.AdditionalFiles.TargetPath = QWRtaW5cVmlld1xOZ3VvaUR1bmdzXERlbGV0ZS5jc2h0bWw=
+build_metadata.AdditionalFiles.CssScope = 
+
+[C:/DOAN/thuctapdoanvachuyende/doan/Admin/View/NguoiDungs/Details.cshtml]
+build_metadata.AdditionalFiles.TargetPath = QWRtaW5cVmlld1xOZ3VvaUR1bmdzXERldGFpbHMuY3NodG1s
+build_metadata.AdditionalFiles.CssScope = 
+
+[C:/DOAN/thuctapdoanvachuyende/doan/Admin/View/NguoiDungs/Edit.cshtml]
+build_metadata.AdditionalFiles.TargetPath = QWRtaW5cVmlld1xOZ3VvaUR1bmdzXEVkaXQuY3NodG1s
+build_metadata.AdditionalFiles.CssScope = 
+
+[C:/DOAN/thuctapdoanvachuyende/doan/Admin/View/NguoiDungs/Index.cshtml]
+build_metadata.AdditionalFiles.TargetPath = QWRtaW5cVmlld1xOZ3VvaUR1bmdzXEluZGV4LmNzaHRtbA==
+build_metadata.AdditionalFiles.CssScope = 
+
+[C:/DOAN/thuctapdoanvachuyende/doan/Admin/View/SanPhams/Create.cshtml]
+build_metadata.AdditionalFiles.TargetPath = QWRtaW5cVmlld1xTYW5QaGFtc1xDcmVhdGUuY3NodG1s
+build_metadata.AdditionalFiles.CssScope = 
+
+[C:/DOAN/thuctapdoanvachuyende/doan/Admin/View/SanPhams/Delete.cshtml]
+build_metadata.AdditionalFiles.TargetPath = QWRtaW5cVmlld1xTYW5QaGFtc1xEZWxldGUuY3NodG1s
+build_metadata.AdditionalFiles.CssScope = 
+
+[C:/DOAN/thuctapdoanvachuyende/doan/Admin/View/SanPhams/Details.cshtml]
+build_metadata.AdditionalFiles.TargetPath = QWRtaW5cVmlld1xTYW5QaGFtc1xEZXRhaWxzLmNzaHRtbA==
+build_metadata.AdditionalFiles.CssScope = 
+
+[C:/DOAN/thuctapdoanvachuyende/doan/Admin/View/SanPhams/Edit.cshtml]
+build_metadata.AdditionalFiles.TargetPath = QWRtaW5cVmlld1xTYW5QaGFtc1xFZGl0LmNzaHRtbA==
+build_metadata.AdditionalFiles.CssScope = 
+
+[C:/DOAN/thuctapdoanvachuyende/doan/Admin/View/SanPhams/Index.cshtml]
+build_metadata.AdditionalFiles.TargetPath = QWRtaW5cVmlld1xTYW5QaGFtc1xJbmRleC5jc2h0bWw=
+build_metadata.AdditionalFiles.CssScope = 
+
+[C:/DOAN/thuctapdoanvachuyende/doan/Views/Account/Login.cshtml]
+build_metadata.AdditionalFiles.TargetPath = Vmlld3NcQWNjb3VudFxMb2dpbi5jc2h0bWw=
+build_metadata.AdditionalFiles.CssScope = 
+
+[C:/DOAN/thuctapdoanvachuyende/doan/Views/Account/Register.cshtml]
+build_metadata.AdditionalFiles.TargetPath = Vmlld3NcQWNjb3VudFxSZWdpc3Rlci5jc2h0bWw=
+build_metadata.AdditionalFiles.CssScope = 
+
+[C:/DOAN/thuctapdoanvachuyende/doan/Views/Home/Index.cshtml]
+build_metadata.AdditionalFiles.TargetPath = Vmlld3NcSG9tZVxJbmRleC5jc2h0bWw=
+build_metadata.AdditionalFiles.CssScope = 
+
+[C:/DOAN/thuctapdoanvachuyende/doan/Views/Home/Privacy.cshtml]
+build_metadata.AdditionalFiles.TargetPath = Vmlld3NcSG9tZVxQcml2YWN5LmNzaHRtbA==
+build_metadata.AdditionalFiles.CssScope = 
+
+[C:/DOAN/thuctapdoanvachuyende/doan/Views/Shared/Bannerusers.cshtml]
+build_metadata.AdditionalFiles.TargetPath = Vmlld3NcU2hhcmVkXEJhbm5lcnVzZXJzLmNzaHRtbA==
+build_metadata.AdditionalFiles.CssScope = 
+
+[C:/DOAN/thuctapdoanvachuyende/doan/Views/Shared/Error.cshtml]
+build_metadata.AdditionalFiles.TargetPath = Vmlld3NcU2hhcmVkXEVycm9yLmNzaHRtbA==
+build_metadata.AdditionalFiles.CssScope = 
+
+[C:/DOAN/thuctapdoanvachuyende/doan/Views/Shared/NavBar.cshtml]
+build_metadata.AdditionalFiles.TargetPath = Vmlld3NcU2hhcmVkXE5hdkJhci5jc2h0bWw=
+build_metadata.AdditionalFiles.CssScope = 
+
+[C:/DOAN/thuctapdoanvachuyende/doan/Views/Shared/_ValidationScriptsPartial.cshtml]
+build_metadata.AdditionalFiles.TargetPath = Vmlld3NcU2hhcmVkXF9WYWxpZGF0aW9uU2NyaXB0c1BhcnRpYWwuY3NodG1s
+build_metadata.AdditionalFiles.CssScope = 
+
+[C:/DOAN/thuctapdoanvachuyende/doan/Views/_ViewImports.cshtml]
+build_metadata.AdditionalFiles.TargetPath = Vmlld3NcX1ZpZXdJbXBvcnRzLmNzaHRtbA==
+build_metadata.AdditionalFiles.CssScope = 
+
+[C:/DOAN/thuctapdoanvachuyende/doan/Views/_ViewStart.cshtml]
+build_metadata.AdditionalFiles.TargetPath = Vmlld3NcX1ZpZXdTdGFydC5jc2h0bWw=
+build_metadata.AdditionalFiles.CssScope = 
+
+[C:/DOAN/thuctapdoanvachuyende/doan/Views/Shared/_Layout.cshtml]
+build_metadata.AdditionalFiles.TargetPath = Vmlld3NcU2hhcmVkXF9MYXlvdXQuY3NodG1s
+build_metadata.AdditionalFiles.CssScope = b-4ji1674wow
